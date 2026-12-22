@@ -1,0 +1,79 @@
+[
+  {
+    "username": "AIRSH0T",
+    "functionName": "shuffleRoom",
+    "error": "ETELEGRAM: 400 Bad Request: message to delete not found",
+    "action": "/start",
+    "createdAt": "05.04.2025, 18:52:49"
+  },
+  {
+    "username": "AIRSH0T",
+    "functionName": "shuffleRoom",
+    "error": "ETELEGRAM: 400 Bad Request: message to delete not found",
+    "action": "/start",
+    "createdAt": "05.04.2025, 18:53:12"
+  },
+  {
+    "username": "Rkzk42",
+    "functionName": "shuffleRoom",
+    "error": "Cannot read properties of undefined (reading 'concat')",
+    "action": "/start",
+    "createdAt": "05.04.2025, 23:46:15"
+  },
+  {
+    "username": "Rkzk42",
+    "functionName": "shuffleRoom",
+    "error": "Cannot read properties of undefined (reading 'concat')",
+    "action": "/start",
+    "createdAt": "05.04.2025, 23:48:20"
+  },
+  {
+    "username": "Rkzk42",
+    "functionName": "addWishesUser",
+    "error": "Cannot create property 'chat_id' on boolean 'false'",
+    "action": "/start",
+    "createdAt": "06.04.2025, 00:34:04"
+  },
+  {
+    "username": "AIRSH0T",
+    "functionName": "changeUserNameRoom",
+    "error": "message is not defined",
+    "action": "Зміна свого ім'я в кімнаті",
+    "createdAt": "06.04.2025, 21:33:58"
+  },
+  {
+    "username": "AIRSH0T",
+    "functionName": "menageRoom",
+    "error": "ETELEGRAM: 400 Bad Request: field \"inline_keyboard\" of the InlineKeyboardMarkup must be an Array of Arrays",
+    "action": "/start",
+    "createdAt": "07.04.2025, 01:35:36"
+  },
+  {
+    "username": "AIRSH0T",
+    "functionName": "menageRoom",
+    "error": "ETELEGRAM: 400 Bad Request: field \"inline_keyboard\" of the InlineKeyboardMarkup must be an Array of Arrays",
+    "action": "/start",
+    "createdAt": "07.04.2025, 01:35:47"
+  },
+  {
+    "username": "AIRSH0T",
+    "functionName": "menageRoom",
+    "error": "removeLastMessages is not a function",
+    "action": "/start",
+    "createdAt": "07.04.2025, 02:59:26"
+  },
+  {
+    "username": "AIRSH0T",
+    "functionName": "whoMySecretSanta",
+    "error": "removeOnlyLastMessage is not defined",
+    "action": "/start",
+    "createdAt": "07.04.2025, 03:06:16"
+  },
+  {
+    "username": "AIRSH0T",
+    "functionName": "whoMySecretSanta",
+    "error": "removeOnlyLastMessage is not defined",
+    "action": "/start",
+    "createdAt": "07.04.2025, 03:08:39"
+  }
+]
